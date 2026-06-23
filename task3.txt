@@ -1,0 +1,280 @@
+ create mode 100644 a1.txt
+23s1082@O-LT-006878 task3 % git commit -m "added a2.txt" a2.txt
+[main 493cfc5] added a2.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a2.txt
+23s1082@O-LT-006878 task3 % git commit -m "added a3.txt" a3.txt
+error: pathspec 'a3.txt' did not match any file(s) known to git
+23s1082@O-LT-006878 task3 % git log --oneline
+493cfc5 (HEAD -> main) added a2.txt
+64cfda8 added a1.txt
+23s1082@O-LT-006878 task3 % touch a3.txt
+23s1082@O-LT-006878 task3 % git add .
+23s1082@O-LT-006878 task3 % git commit -m "added a3.txt" a3.txt
+[main 5b3ad74] added a3.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a3.txt
+23s1082@O-LT-006878 task3 % git log --oneline
+5b3ad74 (HEAD -> main) added a3.txt
+493cfc5 added a2.txt
+64cfda8 added a1.txt
+23s1082@O-LT-006878 task3 % git checkout -b feature1
+Switched to a new branch 'feature1'
+23s1082@O-LT-006878 task3 % touch b{1..4}.txt
+23s1082@O-LT-006878 task3 % git add .
+23s1082@O-LT-006878 task3 % git commit -m "added b1.txt" b1.txt
+[feature1 e921472] added b1.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 b1.txt
+23s1082@O-LT-006878 task3 % git commit -m "added b2.txt" b2.txt
+[feature1 a068a61] added b2.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 b2.txt
+23s1082@O-LT-006878 task3 % git commit -m "added b3.txt" b3.txt
+[feature1 d2b7cac] added b3.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 b3.txt
+23s1082@O-LT-006878 task3 % git commit -m "added b4.txt" b4.txt
+[feature1 d116b69] added b4.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 b4.txt
+23s1082@O-LT-006878 task3 % git log --oneline
+d116b69 (HEAD -> feature1) added b4.txt
+d2b7cac added b3.txt
+a068a61 added b2.txt
+e921472 added b1.txt
+5b3ad74 (main) added a3.txt
+493cfc5 added a2.txt
+64cfda8 added a1.txt
+23s1082@O-LT-006878 task3 % git checkout -b sub-feature-1
+Switched to a new branch 'sub-feature-1'
+23s1082@O-LT-006878 task3 % clear 
+
+23s1082@O-LT-006878 task3 % cd ..
+23s1082@O-LT-006878 Desktop % mkdir task3 
+23s1082@O-LT-006878 Desktop % cd task3
+23s1082@O-LT-006878 task3 % git init
+Initialized empty Git repository in /Users/23s1082/Desktop/task3/.git/
+23s1082@O-LT-006878 task3 % git config user.name "ajay"
+23s1082@O-LT-006878 task3 % git config user.email "ajay@gmail.com"
+23s1082@O-LT-006878 task3 % touch a{1..3}
+23s1082@O-LT-006878 task3 % git add .
+23s1082@O-LT-006878 task3 % git commit -m "added a1.txt" a1.txt
+error: pathspec 'a1.txt' did not match any file(s) known to git
+23s1082@O-LT-006878 task3 % rm -r a{1..3}
+23s1082@O-LT-006878 task3 % ls
+23s1082@O-LT-006878 task3 % touch a{1..3}.txt
+23s1082@O-LT-006878 task3 % git add .
+23s1082@O-LT-006878 task3 % git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	new file:   a1.txt
+	new file:   a2.txt
+	new file:   a3.txt
+
+23s1082@O-LT-006878 task3 % git commit -m "added a1.txt" a1.txt
+[main (root-commit) 2ef4d07] added a1.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a1.txt
+23s1082@O-LT-006878 task3 % git commit -m "added a2.txt" a2.txt
+[main 9f57025] added a2.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a2.txt
+23s1082@O-LT-006878 task3 % git commit -m "added a3.txt" a3.txt
+[main a474eb6] added a3.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a3.txt
+23s1082@O-LT-006878 task3 % git log --oneline
+a474eb6 (HEAD -> main) added a3.txt
+9f57025 added a2.txt
+2ef4d07 added a1.txt
+23s1082@O-LT-006878 task3 % git checkout -b feature-1
+Switched to a new branch 'feature-1'
+23s1082@O-LT-006878 task3 % tocuh a4.txt
+zsh: command not found: tocuh
+23s1082@O-LT-006878 task3 % touch a4.txt
+23s1082@O-LT-006878 task3 % git add .
+23s1082@O-LT-006878 task3 % git commit -m "added a4.txt" a4.txt
+[feature-1 b721f8e] added a4.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a4.txt
+23s1082@O-LT-006878 task3 % git log --oneline
+b721f8e (HEAD -> feature-1) added a4.txt
+a474eb6 (main) added a3.txt
+9f57025 added a2.txt
+2ef4d07 added a1.txt
+23s1082@O-LT-006878 task3 % git checkout -b sub-feature-1
+Switched to a new branch 'sub-feature-1'
+23s1082@O-LT-006878 task3 % git log --oneline
+b721f8e (HEAD -> sub-feature-1, feature-1) added a4.txt
+a474eb6 (main) added a3.txt
+9f57025 added a2.txt
+2ef4d07 added a1.txt
+23s1082@O-LT-006878 task3 % git checkout main
+Switched to branch 'main'
+23s1082@O-LT-006878 task3 % git checkout -b feature-2
+Switched to a new branch 'feature-2'
+23s1082@O-LT-006878 task3 % git log --oneline
+a474eb6 (HEAD -> feature-2, main) added a3.txt
+9f57025 added a2.txt
+2ef4d07 added a1.txt
+23s1082@O-LT-006878 task3 % touch a5.txt
+23s1082@O-LT-006878 task3 % git add .
+23s1082@O-LT-006878 task3 % git commit -m "added a5.txt" a5.txt
+[feature-2 7987465] added a5.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a5.txt
+23s1082@O-LT-006878 task3 % git log --oneline
+7987465 (HEAD -> feature-2) added a5.txt
+a474eb6 (main) added a3.txt
+9f57025 added a2.txt
+2ef4d07 added a1.txt
+23s1082@O-LT-006878 task3 % git checkout feature-1
+Switched to branch 'feature-1'
+23s1082@O-LT-006878 task3 % git log --oneline
+b721f8e (HEAD -> feature-1, sub-feature-1) added a4.txt
+a474eb6 (main) added a3.txt
+9f57025 added a2.txt
+2ef4d07 added a1.txt
+23s1082@O-LT-006878 task3 % touch a6.txt
+23s1082@O-LT-006878 task3 % git add .
+23s1082@O-LT-006878 task3 % git commit -m "added a6.txt" a6.txt
+[feature-1 9f83151] added a6.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a6.txt
+23s1082@O-LT-006878 task3 % git log --oneline
+9f83151 (HEAD -> feature-1) added a6.txt
+b721f8e (sub-feature-1) added a4.txt
+a474eb6 (main) added a3.txt
+9f57025 added a2.txt
+2ef4d07 added a1.txt
+23s1082@O-LT-006878 task3 % git checkout main
+Switched to branch 'main'
+23s1082@O-LT-006878 task3 % touch a7.txt
+23s1082@O-LT-006878 task3 % git add .
+23s1082@O-LT-006878 task3 % git commit -m "added a7.txt" a7.txt
+[main 69eaf1b] added a7.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a7.txt
+23s1082@O-LT-006878 task3 % git log --oneline
+69eaf1b (HEAD -> main) added a7.txt
+a474eb6 added a3.txt
+9f57025 added a2.txt
+2ef4d07 added a1.txt
+23s1082@O-LT-006878 task3 % git checkout sub-feature-1
+Switched to branch 'sub-feature-1'
+23s1082@O-LT-006878 task3 % git log --oneline
+b721f8e (HEAD -> sub-feature-1) added a4.txt
+a474eb6 added a3.txt
+9f57025 added a2.txt
+2ef4d07 added a1.txt
+23s1082@O-LT-006878 task3 % touch a8.txt a9.txt
+23s1082@O-LT-006878 task3 % git add .
+23s1082@O-LT-006878 task3 % git commit -m "added a8.txt" a8.txt
+[sub-feature-1 3a1718d] added a8.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a8.txt
+23s1082@O-LT-006878 task3 % git commit -m "added a9.txt" a9.txt
+[sub-feature-1 1b95983] added a9.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a9.txt
+23s1082@O-LT-006878 task3 % git log --oneline
+1b95983 (HEAD -> sub-feature-1) added a9.txt
+3a1718d added a8.txt
+b721f8e added a4.txt
+a474eb6 added a3.txt
+9f57025 added a2.txt
+2ef4d07 added a1.txt
+23s1082@O-LT-006878 task3 % git checkout main
+Switched to branch 'main'
+23s1082@O-LT-006878 task3 % touch a10.txt
+23s1082@O-LT-006878 task3 % git add .                          
+23s1082@O-LT-006878 task3 % git commit -m "added a10.txt" a10.txt
+[main 1e2ddf8] added a10.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a10.txt
+23s1082@O-LT-006878 task3 % git log --oneline
+1e2ddf8 (HEAD -> main) added a10.txt
+69eaf1b added a7.txt
+a474eb6 added a3.txt
+9f57025 added a2.txt
+2ef4d07 added a1.txt
+23s1082@O-LT-006878 task3 % git checkout feature-1
+Switched to branch 'feature-1'
+23s1082@O-LT-006878 task3 % git merge sub-feature-1
+Merge made by the 'ort' strategy.
+ a8.txt | 0
+ a9.txt | 0
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a8.txt
+ create mode 100644 a9.txt
+23s1082@O-LT-006878 task3 % git log --oneline
+5ee024a (HEAD -> feature-1) Merge branch 'sub-feature-1' into feature-1--->extra commit of sub-feature-1
+1b95983 (sub-feature-1) added a9.txt
+3a1718d added a8.txt
+9f83151 added a6.txt
+b721f8e added a4.txt
+a474eb6 added a3.txt
+9f57025 added a2.txt
+2ef4d07 added a1.txt
+23s1082@O-LT-006878 task3 % git checkout main
+Switched to branch 'main'
+23s1082@O-LT-006878 task3 % git merge feature-1
+Merge made by the 'ort' strategy.
+ a4.txt | 0
+ a6.txt | 0
+ a8.txt | 0
+ a9.txt | 0
+ 4 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a4.txt
+ create mode 100644 a6.txt
+ create mode 100644 a8.txt
+ create mode 100644 a9.txt
+23s1082@O-LT-006878 task3 % git log --oneline
+8880d63 (HEAD -> main) Merge branch 'feature-1'---->extra commit of feature-1
+5ee024a (feature-1) Merge branch 'sub-feature-1' into feature-1--->extra commit of sub-feature-1
+1e2ddf8 added a10.txt
+1b95983 (sub-feature-1) added a9.txt
+3a1718d added a8.txt
+69eaf1b added a7.txt
+9f83151 added a6.txt
+b721f8e added a4.txt
+a474eb6 added a3.txt
+9f57025 added a2.txt
+2ef4d07 added a1.txt
+23s1082@O-LT-006878 task3 % git merge feature-2
+Merge made by the 'ort' strategy.
+ a5.txt | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a5.txt
+23s1082@O-LT-006878 task3 % git log --oneline   
+302d058 (HEAD -> main) Merge branch 'feature-2'----> extra commit of feature-2
+8880d63 Merge branch 'feature-1'---->extra commit of feature-1
+5ee024a (feature-1) Merge branch 'sub-feature-1' into feature-1--->extra commit of sub-feature-1
+1e2ddf8 added a10.txt
+1b95983 (sub-feature-1) added a9.txt
+3a1718d added a8.txt
+69eaf1b added a7.txt
+9f83151 added a6.txt
+7987465 (feature-2) added a5.txt
+b721f8e added a4.txt
+a474eb6 added a3.txt
+9f57025 added a2.txt
+2ef4d07 added a1.txt
+23s1082@O-LT-006878 task3 % cd ..
+23s1082@O-LT-006878 Desktop % cd Git assessment
+cd: string not in pwd: Git
+23s1082@O-LT-006878 Desktop % cd ..
+23s1082@O-LT-006878 ~ % cd Git assessment
+cd: string not in pwd: Git
+23s1082@O-LT-006878 ~ % cd Destop
+cd: no such file or directory: Destop
+23s1082@O-LT-006878 ~ % cd Desktop
+23s1082@O-LT-006878 Desktop % cd Git\ assessment 
+23s1082@O-LT-006878 Git assessment % ls
+23s1082@O-LT-006878 Git assessment % touch task{1..3}.txt
+23s1082@O-LT-006878 Git assessment % 
