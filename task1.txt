@@ -1,0 +1,240 @@
+Last login: Tue Jun 23 10:32:00 on ttys000
+23s1082@O-LT-006878 ~ % ls   
+Applications					Library						Pictures					VirtualBox VMs
+Desktop						Movies						Public
+Documents					Music						PyCharmMiscProject
+Downloads					OneDrive - TOYOTA KIRLOSKAR MOTOR PVT LTD	PycharmProjects
+23s1082@O-LT-006878 ~ % cd Desktop
+23s1082@O-LT-006878 Desktop % mkdir task1
+23s1082@O-LT-006878 Desktop % cd task 1
+cd: string not in pwd: task
+23s1082@O-LT-006878 Desktop % cd task1
+23s1082@O-LT-006878 task1 % git init
+Initialized empty Git repository in /Users/23s1082/Desktop/task1/.git/
+23s1082@O-LT-006878 task1 % git config user.name "ajay"
+23s1082@O-LT-006878 task1 % git config user.email "ajay@gmail.com"
+23s1082@O-LT-006878 task1 % touch a{1..3}.txt
+23s1082@O-LT-006878 task1 % ls
+a1.txt	a2.txt	a3.txt
+23s1082@O-LT-006878 task1 % git add .
+23s1082@O-LT-006878 task1 % git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	new file:   a1.txt
+	new file:   a2.txt
+	new file:   a3.txt
+
+23s1082@O-LT-006878 task1 % git commit -m "c1:added a1.txt" a1.txt
+[main (root-commit) 9ebdbe0] c1:added a1.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a1.txt
+23s1082@O-LT-006878 task1 % git commit -m "c2:added a2.txt" a2.txt
+[main cd15789] c2:added a2.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a2.txt
+23s1082@O-LT-006878 task1 % git commit -m "c3:added a3.txt" a3.txt
+[main d1fec59] c3:added a3.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a3.txt
+23s1082@O-LT-006878 task1 % git log --oneline
+d1fec59 (HEAD -> main) c3:added a3.txt
+cd15789 c2:added a2.txt
+9ebdbe0 c1:added a1.txt
+23s1082@O-LT-006878 task1 % git checkout -b feature1
+Switched to a new branch 'feature1'
+23s1082@O-LT-006878 task1 % tocuh x{1..2}.txt
+zsh: command not found: tocuh
+23s1082@O-LT-006878 task1 % touch x1.txt x2.txt
+23s1082@O-LT-006878 task1 % ls
+a1.txt	a2.txt	a3.txt	x1.txt	x2.txt
+23s1082@O-LT-006878 task1 % git add .
+23s1082@O-LT-006878 task1 % git status
+On branch feature1
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   x1.txt
+	new file:   x2.txt
+
+23s1082@O-LT-006878 task1 % git commit -m "x1: added x1.txt" x1.txt
+[feature1 191b384] x1: added x1.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 x1.txt
+23s1082@O-LT-006878 task1 % git commit -m "x2: added x2.txt" x2.txt
+[feature1 1e313b7] x2: added x2.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 x2.txt
+23s1082@O-LT-006878 task1 % git log --oneline
+1e313b7 (HEAD -> feature1) x2: added x2.txt
+191b384 x1: added x1.txt
+d1fec59 (main) c3:added a3.txt
+cd15789 c2:added a2.txt
+9ebdbe0 c1:added a1.txt
+23s1082@O-LT-006878 task1 % git checkout main
+Switched to branch 'main'
+23s1082@O-LT-006878 task1 % nano a1.txt
+23s1082@O-LT-006878 task1 % cat a1.txt
+Hello Everyone 
+How are you all 
+23s1082@O-LT-006878 task1 % git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   a1.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+23s1082@O-LT-006878 task1 % git add .
+23s1082@O-LT-006878 task1 % git status
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   a1.txt
+
+23s1082@O-LT-006878 task1 % git commit -m "c4:added content in a1.txt" a1.txt 
+[main 9024fd5] c4:added content in a1.txt
+ 1 file changed, 2 insertions(+)
+23s1082@O-LT-006878 task1 % git log --oneline
+9024fd5 (HEAD -> main) c4:added content in a1.txt
+d1fec59 c3:added a3.txt
+cd15789 c2:added a2.txt
+9ebdbe0 c1:added a1.txt
+23s1082@O-LT-006878 task1 % git checkout -b feature2
+Switched to a new branch 'feature2'
+23s1082@O-LT-006878 task1 % touch y1.txt
+23s1082@O-LT-006878 task1 % git add .
+23s1082@O-LT-006878 task1 % git status
+On branch feature2
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   y1.txt
+
+23s1082@O-LT-006878 task1 % git commit -m"y1: added y1.txt" y1.txt   
+[feature2 31e5bb0] y1: added y1.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 y1.txt
+23s1082@O-LT-006878 task1 % git log --oneline 
+31e5bb0 (HEAD -> feature2) y1: added y1.txt
+9024fd5 (main) c4:added content in a1.txt
+d1fec59 c3:added a3.txt
+cd15789 c2:added a2.txt
+9ebdbe0 c1:added a1.txt
+23s1082@O-LT-006878 task1 % nano y1.txt
+23s1082@O-LT-006878 task1 % cat y1.txt
+Hello everyone 
+good morninig
+23s1082@O-LT-006878 task1 % git status
+On branch feature2
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   y1.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+23s1082@O-LT-006878 task1 % git add .
+23s1082@O-LT-006878 task1 % git commit -m "y2: adding the content in y1.txt" y1.txt
+[feature2 56d7b9f] y2: adding the content in y1.txt
+ 1 file changed, 2 insertions(+)
+23s1082@O-LT-006878 task1 % git log --oneline
+56d7b9f (HEAD -> feature2) y2: adding the content in y1.txt
+31e5bb0 y1: added y1.txt
+9024fd5 (main) c4:added content in a1.txt
+d1fec59 c3:added a3.txt
+cd15789 c2:added a2.txt
+9ebdbe0 c1:added a1.txt
+23s1082@O-LT-006878 task1 % git checkout main
+Switched to branch 'main'
+23s1082@O-LT-006878 task1 % git log --oneline
+9024fd5 (HEAD -> main) c4:added content in a1.txt
+d1fec59 c3:added a3.txt
+cd15789 c2:added a2.txt
+9ebdbe0 c1:added a1.txt
+23s1082@O-LT-006878 task1 % nano a2.txt
+23s1082@O-LT-006878 task1 % cat a2.txt
+Hello good morning all of you
+23s1082@O-LT-006878 task1 % git add .
+23s1082@O-LT-006878 task1 % git status
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   a2.txt
+
+23s1082@O-LT-006878 task1 % git commit -m"c5:added the content in a2.txt" a2txt
+error: pathspec 'a2txt' did not match any file(s) known to git
+23s1082@O-LT-006878 task1 % git commit -m"c5:added the content in a2.txt" a2.txt
+[main 0e5ed5f] c5:added the content in a2.txt
+ 1 file changed, 1 insertion(+)
+23s1082@O-LT-006878 task1 % git log --oneline
+0e5ed5f (HEAD -> main) c5:added the content in a2.txt
+9024fd5 c4:added content in a1.txt
+d1fec59 c3:added a3.txt
+cd15789 c2:added a2.txt
+9ebdbe0 c1:added a1.txt
+23s1082@O-LT-006878 task1 % git remote add origin https://github.com/ajay-barik0505/task1.git
+23s1082@O-LT-006878 task1 % git remote -v
+origin	https://github.com/ajay-barik0505/task1.git (fetch)
+origin	https://github.com/ajay-barik0505/task1.git (push)
+23s1082@O-LT-006878 task1 % git push origin feature1
+Enumerating objects: 11, done.
+Counting objects: 100% (11/11), done.
+Delta compression using up to 10 threads
+Compressing objects: 100% (9/9), done.
+Writing objects: 100% (11/11), 901 bytes | 901.00 KiB/s, done.
+Total 11 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), done.
+To https://github.com/ajay-barik0505/task1.git
+ * [new branch]      feature1 -> feature1
+23s1082@O-LT-006878 task1 % git push origin feature2
+Enumerating objects: 10, done.
+Counting objects: 100% (10/10), done.
+Delta compression using up to 10 threads
+Compressing objects: 100% (6/6), done.
+Writing objects: 100% (8/8), 712 bytes | 712.00 KiB/s, done.
+Total 8 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), done.
+remote: 
+remote: Create a pull request for 'feature2' on GitHub by visiting:
+remote:      https://github.com/ajay-barik0505/task1/pull/new/feature2
+remote: 
+To https://github.com/ajay-barik0505/task1.git
+ * [new branch]      feature2 -> feature2
+23s1082@O-LT-006878 task1 % git log --oneline
+0e5ed5f (HEAD -> main) c5:added the content in a2.txt
+9024fd5 c4:added content in a1.txt
+d1fec59 c3:added a3.txt
+cd15789 c2:added a2.txt
+9ebdbe0 c1:added a1.txt
+23s1082@O-LT-006878 task1 % git checkout feature1
+Switched to branch 'feature1'
+23s1082@O-LT-006878 task1 % git log --oneline    
+1e313b7 (HEAD -> feature1, origin/feature1) x2: added x2.txt
+191b384 x1: added x1.txt
+d1fec59 c3:added a3.txt
+cd15789 c2:added a2.txt
+9ebdbe0 c1:added a1.txt
+23s1082@O-LT-006878 task1 % git checkout feature2
+Switched to branch 'feature2'
+23s1082@O-LT-006878 task1 % git log --oneline    
+56d7b9f (HEAD -> feature2, origin/feature2) y2: adding the content in y1.txt
+31e5bb0 y1: added y1.txt
+9024fd5 c4:added content in a1.txt
+d1fec59 c3:added a3.txt
+cd15789 c2:added a2.txt
+9ebdbe0 c1:added a1.txt
+23s1082@O-LT-006878 task1 % git branch -a
+  feature1
+* feature2
+  main
+  remotes/origin/feature1
+  remotes/origin/feature2
+23s1082@O-LT-006878 task1 % 
+
+git hub username:- ajay-barik0505
+repository name:- task1
+
+
+
+#git
